@@ -1,5 +1,3 @@
-# 📱 For Android 
-
 Document for setup Android Project
 
 ### 📔 Maven Central 
