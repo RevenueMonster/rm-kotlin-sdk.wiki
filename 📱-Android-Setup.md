@@ -10,7 +10,7 @@ repositories {
 
 dependencies {
     //RM SDK 
-    implementation("io.revenuemonster.sdk:rm-kotlin-sdk:2.0.0")
+    implementation("io.revenuemonster.sdk:rm-kotlin-sdk:2.0.1")
     //Coroutine
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4")
     //Kotlinx Datatime
@@ -21,7 +21,7 @@ dependencies {
 
 For SDK you can more specific
 ``` gradle
-implementation("io.revenuemonster.sdk:rm-kotlin-sdk-android:2.0.0")
+implementation("io.revenuemonster.sdk:rm-kotlin-sdk-android:2.0.1")
 ```
 
 
